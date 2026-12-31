@@ -116,7 +116,7 @@
 
 # 💡 Featured Projects
 
-- 🌿 **EventBuddy** — AI Event Organiser Platform
+- 🌿 **EventBuddy** — AI Event Organiser Platform.
 - 🤖 **EduVerse- Smart Learnign Platform** 
 - 🌐 **Personal Portfolio**
 - 💻 **Open Source Contributions**
