@@ -143,7 +143,6 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KartikeyG-world&theme=tokyonight&utcOffset=5.5"/>
 
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=KartikeyG-world&theme=dracula&bg_color=0d0d2b&color=A78BFA&line=7C3AED&point=A78BFA&hide_border=true"/> -->
-
 </div> 
 
 ---
