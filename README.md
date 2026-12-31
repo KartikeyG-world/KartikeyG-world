@@ -7,7 +7,7 @@
 </div>
 
 # Hey, I'm Kartik Gupta 👋
-### Java Developer • Full Stack Developer • Open Source Contributor
+### Java Developer • Full Stack Developer • Open Source Contributor + Project Admin
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=900&lines=Hi+I+am+Kartik;Building+Scalable+Software+Solutions;Java+Developer+%7C+MERN+Stack+Developer;Exploring+Artificial+Intelligence+%26+Machine+Learning;Open+Source+Contributor;Always+Learning+Something+New" alt="Typing Animation"/>
 
